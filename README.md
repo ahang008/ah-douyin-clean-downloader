@@ -48,4 +48,11 @@
 
 
 合作推广：受众是跨境出海、独立开发者、AI视频爱好者。产品推广、模型测评。相关产品如需推广，可以和我联系。微信 Zephyr136。邮箱 a1165094791@gmail.com。X：https://x.com/Astronaut_1216
+---
 
+## About the Author
+
+Built by **AHANG** ([ahang.ai](https://ahang.ai) | X: [@Astronaut_1216](https://x.com/Astronaut_1216)) — former AI Product Manager & B2B AI Product Line Lead.
+
+- **AI Product GTM & Developer Marketing Playbook (Chinese-Speaking X):** [ahang.ai/en/brand/gtm](https://ahang.ai/en/brand/gtm)
+- **2026 Open Benchmark Dataset (65 Audited AI Campaigns on X):** [ahang.ai/en/brand/report](https://ahang.ai/en/brand/report) | [JSON API](https://ahang.ai/api/cases.json)
