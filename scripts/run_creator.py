@@ -22,7 +22,6 @@ import signal
 import subprocess
 import sys
 import tempfile
-import time
 from urllib.parse import urlparse
 
 SCRIPTS = Path(__file__).resolve().parent
